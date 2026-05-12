@@ -1,0 +1,6 @@
+classes: user defined datatype
+  SCHEMA:
+   struct result{int rollno;
+                 char grade;
+                char name[50];
+                float marks}
